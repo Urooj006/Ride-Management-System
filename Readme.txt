@@ -78,5 +78,4 @@ Run the executable:
 ./RideManagementSystem
 
 
-Follow the console menu to use the system.
 
