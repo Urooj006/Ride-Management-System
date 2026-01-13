@@ -3,7 +3,7 @@
 #include <string>
 using namespace std;
 
-/* ===================== VEHICLE ===================== */
+/*  VEHICLE  */
 class Vehicle
 {
 private:
@@ -42,7 +42,7 @@ public:
     }
 };
 
-/* ===================== DRIVER ===================== */
+/*  DRIVER  */
 class Driver
 {
 private:
@@ -52,7 +52,7 @@ private:
     Vehicle vehicle;
 
 public:
-    Driver() {} // ✅ Required for Visual Studio
+    Driver() {} 
 
     Driver(int id, string n, float r, Vehicle v)
     {
@@ -76,7 +76,7 @@ public:
     }
 };
 
-/* ===================== PASSENGER ===================== */
+/*  PASSENGER  */
 class Passenger
 {
 private:
@@ -84,7 +84,7 @@ private:
     string name;
 
 public:
-    Passenger() {} // ✅ Required
+    Passenger() {} 
 
     Passenger(int id, string n)
     {
@@ -99,7 +99,7 @@ public:
     }
 };
 
-/* ===================== RIDE ===================== */
+/*  RIDE  */
 class Ride
 {
 private:
@@ -135,7 +135,7 @@ public:
     }
 };
 
-/* ===================== RIDE MANAGER ===================== */
+/*  RIDE MANAGER  */
 class RideManager
 {
 private:
@@ -216,7 +216,7 @@ public:
     }
 };
 
-/* ===================== MAIN ===================== */
+/*  MAIN  */
 int main()
 {
     RideManager manager;
